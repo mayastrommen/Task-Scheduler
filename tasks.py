@@ -15,7 +15,6 @@ def create_tasks(task_name, start, finish):
 def get_tasks():
     tasks = []
 
-    print("Task Scheduler\n")
     print("Enter your tasks below.\n")
     print("Enter 'done' when you are finished.\n")
     print("Times should be entered in military time(HHMM). (ex. 8:34am -> 0834) \n")
@@ -26,8 +25,8 @@ def get_tasks():
         if task_name.lower() == "done":
             break
         try:
-            start = float(input("Start: "))
-            finish = float(input("Finish: "))
+            start = int(input("Start: "))
+            finish = int(input("Finish: "))
 
             task = create_tasks(task_name, start, finish)
             tasks.append(task)
