@@ -34,6 +34,6 @@ def get_tasks():
 
             print("Task added.\n")
         except ValueError as error:
-            print("Invalid input: \n", error)
+            print("Invalid input: ", error)
             print("Please try again.\n")
     return tasks
