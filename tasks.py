@@ -17,7 +17,7 @@ def get_tasks():
     while True:
         task_name = input("Task name: ")
 
-        if name.lower() == "done":
+        if task_name.lower() == "done":
             break
         try:
             start = float(input("Start: "))
