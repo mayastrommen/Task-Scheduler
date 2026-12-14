@@ -20,7 +20,7 @@ def main():
         print("No tasks entered.\n")
         return
     selected_tasks = schedule_tasks(tasks)
-    print("Optimal Schedule: \n")
+    print("Optimal Schedule: ")
     print("--------------------")
     for task in selected_tasks:
         name, start, finish = task
